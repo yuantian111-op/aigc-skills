@@ -1,0 +1,118 @@
+{
+  "title": "她看见他手机里的消息",
+  "format": "9:16",
+  "fps": 25,
+  "axis": "A sits frame-left, B frame-right; camera stays on the window side",
+  "shots": [
+    {
+      "id": 1,
+      "seconds": 2,
+      "size": "medium",
+      "angle": "45",
+      "subject": "both",
+      "movement": "static",
+      "action": "B puts phone face down; A's spoon stops",
+      "line": "",
+      "cut": "on action"
+    },
+    {
+      "id": 2,
+      "seconds": 3.5,
+      "size": "close",
+      "angle": "eye",
+      "subject": "A",
+      "movement": "slow push",
+      "action": "A looks up, fingers on cup rim",
+      "line": "你刚才在看什么？",
+      "cut": "on line landing"
+    },
+    {
+      "id": 3,
+      "seconds": 2.5,
+      "size": "ots",
+      "angle": "45",
+      "subject": "B",
+      "movement": "static",
+      "action": "B slides phone 2cm toward himself, half smile",
+      "line": "工作群。",
+      "cut": "on eyeline"
+    },
+    {
+      "id": 4,
+      "seconds": 1.5,
+      "size": "extreme_close",
+      "angle": "top",
+      "subject": "phone",
+      "movement": "static",
+      "action": "screen face down, edge lights then dies",
+      "line": "",
+      "cut": "on notification sound"
+    },
+    {
+      "id": 5,
+      "seconds": 3,
+      "size": "close",
+      "angle": "eye",
+      "subject": "A",
+      "movement": "static",
+      "action": "A drinks, throat moves, no follow-up",
+      "line": "",
+      "cut": "after reaction"
+    },
+    {
+      "id": 6,
+      "seconds": 2.5,
+      "size": "medium",
+      "angle": "45",
+      "subject": "both",
+      "movement": "static",
+      "action": "B reaches for her hand, stops mid-air",
+      "line": "你别多想。",
+      "cut": "on action"
+    },
+    {
+      "id": 7,
+      "seconds": 2,
+      "size": "close",
+      "angle": "top",
+      "subject": "A_hand",
+      "movement": "static",
+      "action": "A withdraws hand under table",
+      "line": "",
+      "cut": "on action completion"
+    },
+    {
+      "id": 8,
+      "seconds": 3,
+      "size": "close",
+      "angle": "eye",
+      "subject": "B",
+      "movement": "slow push",
+      "action": "B's hand falls, grips phone edge",
+      "line": "晚上我跟你解释。",
+      "cut": "on stressed word"
+    },
+    {
+      "id": 9,
+      "seconds": 2.5,
+      "size": "close",
+      "angle": "eye",
+      "subject": "A",
+      "movement": "static",
+      "action": "A looks out window, B reflected in glass",
+      "line": "不用了。",
+      "cut": "on eyeline"
+    },
+    {
+      "id": 10,
+      "seconds": 4,
+      "size": "medium",
+      "angle": "45",
+      "subject": "both",
+      "movement": "slow pull",
+      "action": "A exits frame-left; B alone, phone buzzes",
+      "line": "",
+      "cut": "hold 0.5s then black"
+    }
+  ]
+}

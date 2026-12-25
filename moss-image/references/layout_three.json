@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "meta": ["photograph"],
+    "canvas": "single",
+    "caption": "Three girls kneel on silk cushions in a dark traditional room, warm candlelight from a low table, deep shadows, blue archive art style, anime illustration, best quality, cinematic lighting"
+  },
+  "items": [
+    {
+      "label": "character",
+      "caption": "rio \\(blue archive\\), blue archive, kneeling on the center cushion facing the viewer, black qipao open at the collar, hands resting on her thighs",
+      "bbox": [-400, -250, 430, 250]
+    },
+    {
+      "label": "character",
+      "caption": "kisaki \\(blue archive\\), blue archive, kneeling on the left, leaning close to the center girl's ear, whispering",
+      "bbox": [-380, -660, 400, -240]
+    },
+    {
+      "label": "character",
+      "caption": "hina \\(blue archive\\), blue archive, kneeling on the right, resting her head on the center girl's shoulder",
+      "bbox": [-330, 240, 380, 660]
+    }
+  ],
+  "bbox_coord_space": "abs_centralized",
+  "bbox_format": "yxyx"
+}
